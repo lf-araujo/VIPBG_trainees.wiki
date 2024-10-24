@@ -1,4 +1,3 @@
-* OpenMx facilities
 
 ** Quick way to optimize ordinal variables levels by coalescing adjacent levels instead of lumping them into the last level as is done in dplyr 
 
