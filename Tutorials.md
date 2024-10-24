@@ -1,5 +1,5 @@
 
-* Mendelian randomization and simulations with twin data
+#+title: Mendelian randomization and simulations with twin data
 
 ** Recap, Mendelian randomization assumptions
 
